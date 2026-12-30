@@ -16,7 +16,7 @@ export const skillCategories = [
   {
     title: "Backend",
 
-    skills: ["C#", ".NET"],
+    skills: ["C#", ".NET", "Python", "FastAPI", "Java", "Spring Boot"],
   },
   {
     title: "Tools & Platforms",
@@ -28,6 +28,8 @@ export const skillCategories = [
       "VS Code",
       "Figma",
       "Postman",
+      "Intellij IDEA",
+      "PostgreSQL",
     ],
   },
   {

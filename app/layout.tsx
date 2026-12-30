@@ -9,18 +9,24 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "David Sanjaya | Frontend Developer",
+  title: "David Sanjaya | Software Developer",
   description:
-    "Frontend Developer with 5+ years of experience building scalable enterprise applications using Blazor, React, Next.js, TypeScript, and C#.",
+    "Software Developer with 11+ years of experience building scalable enterprise applications using React.js, Next.js, Blazor, Python, Java and C#.",
   keywords: [
     "David Sanjaya",
-    "Frontend Developer",
+    "Software Developer",
     "Blazor",
     "React",
     "Next.js",
     "TypeScript",
     "C#",
     "Portfolio",
+    "Python",
+    "Java",
+    "FastAPI",
+    "Sprint Boot",
+    "Android",
+    "React Native",
   ],
   authors: [
     {
@@ -36,7 +42,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://davidsanjaya.vercel.app"),
   openGraph: {
     title: "David Sanjaya",
-    description: "Frontend Developer",
+    description: "Software Developer",
     images: [
       {
         url: "/opengraph-image.png",

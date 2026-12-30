@@ -6,13 +6,13 @@ export const profile: Profile = {
 
     name: "David Sanjaya",
 
-    title: "Frontend Developer",
+    title: "Software Developer",
 
     tagline:
-      "Building scalable enterprise applications with Blazor, React, and Next.js.",
+      "Building scalable enterprise applications with React.js, Next.js, Blazor, Android, React Native, Python, Java and C#",
 
     description:
-      "Frontend developer with 5+ years of experience building enterprise web applications. My background spans React, Next.js, TypeScript, Blazor, and C#. I enjoy designing maintainable UI architectures, creating reusable component libraries, and collaborating closely with designers, product owners, and backend teams. Over the years I've worked across multiple industries and helped deliver applications used by internal business teams and enterprise customers.",
+      "Software developer with 11+ years of experience building enterprise web applications. My background spans React.js, Next.js, Blazor, Android, React Native, Python, Java and C#. I enjoy designing maintainable UI architectures, creating reusable component libraries, and collaborating closely with designers, product owners, and backend teams. Over the years I've worked across multiple industries and helped deliver applications used by internal business teams and enterprise customers.",
   },
 
   contact: {
@@ -50,7 +50,7 @@ export const profile: Profile = {
   ],
   statistics: [
     {
-      value: "5+",
+      value: "11+",
       label: "Years Experience",
     },
     {
@@ -58,7 +58,7 @@ export const profile: Profile = {
       label: "Projects Delivered",
     },
     {
-      value: "3",
+      value: "7",
       label: "Companies",
     },
   ],
